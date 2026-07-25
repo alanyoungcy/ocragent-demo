@@ -1,0 +1,105 @@
+{
+  "type": "object",
+  "properties": {
+    "statement_type": {
+      "type": "string",
+      "description": "Type of financial statement, e.g. Balance Sheet, Income Statement, Cash Flow Statement"
+    },
+    "entity_name": {
+      "type": "string",
+      "description": "Company or reporting entity name"
+    },
+    "reporting_period_start": {
+      "type": "string",
+      "description": "Start date of reporting period (YYYY-MM-DD when possible)"
+    },
+    "reporting_period_end": {
+      "type": "string",
+      "description": "End date of reporting period (YYYY-MM-DD when possible)"
+    },
+    "statement_date": {
+      "type": "string",
+      "description": "Date shown on statement"
+    },
+    "fiscal_year": {
+      "type": "string",
+      "description": "Fiscal year label if shown"
+    },
+    "fiscal_quarter": {
+      "type": "string",
+      "description": "Fiscal quarter label if shown"
+    },
+    "currency": {
+      "type": "string",
+      "description": "Reporting currency code or symbol, e.g. USD, HKD"
+    },
+    "units": {
+      "type": "string",
+      "description": "Scale of numbers if shown, e.g. thousands, millions"
+    },
+    "income_statement": {
+      "type": "object",
+      "description": "Income statement metrics",
+      "properties": {
+        "revenue": { "type": "string", "description": "Total revenue/sales" },
+        "cost_of_goods_sold": { "type": "string", "description": "Cost of goods sold / cost of revenue" },
+        "gross_profit": { "type": "string", "description": "Gross profit" },
+        "operating_expenses": { "type": "string", "description": "Total operating expenses" },
+        "operating_income": { "type": "string", "description": "Operating income" },
+        "interest_expense": { "type": "string", "description": "Interest expense" },
+        "income_before_tax": { "type": "string", "description": "Income before tax" },
+        "income_tax_expense": { "type": "string", "description": "Income tax expense" },
+        "net_income": { "type": "string", "description": "Net income / profit after tax" },
+        "ebitda": { "type": "string", "description": "EBITDA if present" },
+        "eps_basic": { "type": "string", "description": "Basic earnings per share" },
+        "eps_diluted": { "type": "string", "description": "Diluted earnings per share" }
+      }
+    },
+    "balance_sheet": {
+      "type": "object",
+      "description": "Balance sheet metrics",
+      "properties": {
+        "cash_and_cash_equivalents": { "type": "string", "description": "Cash and cash equivalents" },
+        "accounts_receivable": { "type": "string", "description": "Accounts receivable" },
+        "inventory": { "type": "string", "description": "Inventory" },
+        "total_current_assets": { "type": "string", "description": "Total current assets" },
+        "property_plant_and_equipment": { "type": "string", "description": "Property, plant, and equipment (net)" },
+        "total_assets": { "type": "string", "description": "Total assets" },
+        "accounts_payable": { "type": "string", "description": "Accounts payable" },
+        "short_term_debt": { "type": "string", "description": "Short-term debt" },
+        "total_current_liabilities": { "type": "string", "description": "Total current liabilities" },
+        "long_term_debt": { "type": "string", "description": "Long-term debt" },
+        "total_liabilities": { "type": "string", "description": "Total liabilities" },
+        "share_capital": { "type": "string", "description": "Share capital/common stock" },
+        "retained_earnings": { "type": "string", "description": "Retained earnings" },
+        "total_equity": { "type": "string", "description": "Total equity" },
+        "total_liabilities_and_equity": { "type": "string", "description": "Total liabilities and equity" }
+      }
+    },
+    "cash_flow_statement": {
+      "type": "object",
+      "description": "Cash flow statement metrics",
+      "properties": {
+        "net_cash_from_operating_activities": { "type": "string", "description": "Net cash from operating activities" },
+        "net_cash_from_investing_activities": { "type": "string", "description": "Net cash from investing activities" },
+        "net_cash_from_financing_activities": { "type": "string", "description": "Net cash from financing activities" },
+        "net_change_in_cash": { "type": "string", "description": "Net change in cash" },
+        "beginning_cash_balance": { "type": "string", "description": "Beginning cash balance" },
+        "ending_cash_balance": { "type": "string", "description": "Ending cash balance" }
+      }
+    },
+    "key_ratios": {
+      "type": "object",
+      "description": "Key financial ratios if explicitly shown",
+      "properties": {
+        "gross_margin": { "type": "string", "description": "Gross margin ratio/percentage" },
+        "operating_margin": { "type": "string", "description": "Operating margin ratio/percentage" },
+        "net_margin": { "type": "string", "description": "Net margin ratio/percentage" },
+        "current_ratio": { "type": "string", "description": "Current ratio" },
+        "debt_to_equity": { "type": "string", "description": "Debt-to-equity ratio" },
+        "return_on_equity": { "type": "string", "description": "ROE" },
+        "return_on_assets": { "type": "string", "description": "ROA" }
+      }
+    }
+  }
+}

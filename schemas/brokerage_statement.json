@@ -1,0 +1,109 @@
+{
+  "type": "object",
+  "properties": {
+    "statement_type": {
+      "type": "string",
+      "description": "Document type label, e.g. Brokerage Statement"
+    },
+    "institution_name": {
+      "type": "string",
+      "description": "Brokerage or financial institution name"
+    },
+    "account_holder_name": {
+      "type": "string",
+      "description": "Primary account holder name"
+    },
+    "account_number": {
+      "type": "string",
+      "description": "Account number as shown on statement"
+    },
+    "statement_period_start": {
+      "type": "string",
+      "description": "Start date of statement period (YYYY-MM-DD when possible)"
+    },
+    "statement_period_end": {
+      "type": "string",
+      "description": "End date of statement period (YYYY-MM-DD when possible)"
+    },
+    "statement_date": {
+      "type": "string",
+      "description": "Statement issue date"
+    },
+    "base_currency": {
+      "type": "string",
+      "description": "Base currency code or symbol, e.g. USD, HKD"
+    },
+    "opening_market_value": {
+      "type": "string",
+      "description": "Portfolio/account market value at period start"
+    },
+    "closing_market_value": {
+      "type": "string",
+      "description": "Portfolio/account market value at period end"
+    },
+    "cash_balance": {
+      "type": "string",
+      "description": "Ending cash balance"
+    },
+    "total_deposits": {
+      "type": "string",
+      "description": "Total deposits/contributions during period"
+    },
+    "total_withdrawals": {
+      "type": "string",
+      "description": "Total withdrawals/distributions during period"
+    },
+    "realized_gain_loss": {
+      "type": "string",
+      "description": "Realized gain/loss for the period"
+    },
+    "unrealized_gain_loss": {
+      "type": "string",
+      "description": "Unrealized gain/loss as of statement end"
+    },
+    "fees_and_charges_total": {
+      "type": "string",
+      "description": "Total fees and charges during period"
+    },
+    "dividends_and_interest_total": {
+      "type": "string",
+      "description": "Total dividends and/or interest received"
+    },
+    "holdings": {
+      "type": "array",
+      "description": "Security positions at statement end",
+      "items": {
+        "type": "object",
+        "properties": {
+          "symbol": { "type": "string", "description": "Ticker symbol" },
+          "security_name": { "type": "string", "description": "Security full name" },
+          "asset_type": { "type": "string", "description": "Asset class, e.g. Equity, ETF, Bond" },
+          "quantity": { "type": "string", "description": "Units/shares held" },
+          "price": { "type": "string", "description": "Price per unit at statement close" },
+          "market_value": { "type": "string", "description": "Position market value" },
+          "cost_basis": { "type": "string", "description": "Position cost basis if shown" },
+          "unrealized_gain_loss": { "type": "string", "description": "Unrealized P/L for position" },
+          "currency": { "type": "string", "description": "Position currency" }
+        }
+      }
+    },
+    "transactions": {
+      "type": "array",
+      "description": "Transaction activity during statement period",
+      "items": {
+        "type": "object",
+        "properties": {
+          "trade_date": { "type": "string", "description": "Trade date" },
+          "settlement_date": { "type": "string", "description": "Settlement date" },
+          "description": { "type": "string", "description": "Transaction description" },
+          "symbol": { "type": "string", "description": "Ticker symbol involved" },
+          "transaction_type": { "type": "string", "description": "Buy/Sell/Dividend/Fee/etc." },
+          "quantity": { "type": "string", "description": "Units transacted" },
+          "price": { "type": "string", "description": "Price per unit" },
+          "amount": { "type": "string", "description": "Transaction amount" },
+          "currency": { "type": "string", "description": "Currency" }
+        }
+      }
+    }
+  }
+}

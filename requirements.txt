@@ -1,0 +1,33 @@
+# Landing AI ADE
+landingai-ade>=1.13.0
+
+# Agent framework
+langchain>=0.3.0
+langchain-openai>=0.3.0
+langgraph>=0.3.0
+
+# Core
+openai>=1.60.0
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+python-dotenv>=1.0.0
+pymupdf>=1.25.0
+
+# DeepSeek-OCR local (Transformers + MPS) — pins from DeepSeekOCR-Cli
+torch>=2.2.0
+torchvision>=0.15.0
+transformers==4.46.3
+Pillow>=10.0.0
+einops>=0.8.0
+addict>=2.4.0
+easydict>=1.10
+accelerate>=1.0.0
+
+# API
+fastapi>=0.115.0
+uvicorn[standard]>=0.34.0
+python-multipart>=0.0.20
+
+# CLI & utilities
+typer>=0.15.0
+rich>=13.0.0
